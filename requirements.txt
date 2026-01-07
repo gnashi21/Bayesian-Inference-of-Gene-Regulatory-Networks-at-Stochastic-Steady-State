@@ -1,0 +1,16 @@
+# Core Bayesian Inference
+pymc>=5.0.0
+pytensor
+
+# Stochastic Simulation
+gillespiey2
+
+# Data Science & Math
+numpy
+pandas
+scipy
+matplotlib
+
+# Optional: Notebooks and Analysis
+jupyter
+arviz
